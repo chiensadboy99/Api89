@@ -10,7 +10,7 @@ import pytz
 BOT_TOKEN = "8684463452:AAF63cKhatW3kk1ZLORZEfN6j7kzfGQjLiI"
 ADMIN_ID = 7071414779
 DATA_FILE = "data.json"
-API_URL = "https://sicbo9-production.up.railway.app/stats" 
+API_URL = "https://sicbo9-production.up.railway.app/predict" 
 QR_IMAGE = "qr.jpg"
 
 # ====== HÀM QUẢN LÝ DỮ LIỆU ======
